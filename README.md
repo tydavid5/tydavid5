@@ -39,7 +39,7 @@
 - QoreChain SDK, PR 3: make broadcast results JSON serializable, gas as a number, not bigint.
 - Hermes Agent, PR 150638: add Recall Vault to the plugin catalog. Merged.
 
-## Elsewhere
+## Find me Elsewhere
 
 - Devpost: https://devpost.com/tydavid5
 - Kaggle: https://www.kaggle.com/arc5ive
