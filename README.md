@@ -37,6 +37,8 @@
 - Wagmi, PR 5307: let a deployment alias an artifact ABI under a new name.
 - QoreChain SDK, PR 3: make broadcast results JSON serializable, gas as a number, not bigint.
 - Hermes Agent, PR 150638: add Recall Vault to the plugin catalog. Merged.
+- MetaMask, PR 40207: remove the legacy swapsTransactions key from Engine.resetState so TransactionController stops throwing on every update. Fixes issue 40065. Merged.
+- Veil, PR 285: add SEP-10 challenge verification tests and validation. Merged.
 
 ## Find me Elsewhere
 
