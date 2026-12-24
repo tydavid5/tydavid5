@@ -1,6 +1,6 @@
 <div align="center">
 
-![Hey! I'm 5](header.png)
+![Hey! I'm 5](header.png?v=2)
 
 </div>
 
