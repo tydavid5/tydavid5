@@ -27,7 +27,7 @@
 | --- | --- | --- | --- |
 | Anfààní | Applications are wasted on jobs marked remote that might actually be georestricted (Nigeria-First Prototype). | JavaScript, Node.js, Vercel | https://anfaani-amber.vercel.app |
 | Immune Response Simulator | Helps Students & Professionals picture Immunity from one body extending up to a whole population. | Interactive simulation | https://github.com/tydavid5/immune-response-simulator |
-| FieldCare | Offer Rural health workers triage assistance when they are offline, and a fuller care plan when they are back online. | JavaScript, Firebase, Gemini | https://fieldcare.vercel.app |
+| FalconPerp | Solana perp traders hold margin in Ed25519 accounts, so one quantum break of that curve could drain every open position at once. | Anchor, Solana, Falcon-512 | https://falcon-perp.vercel.app |
 
 ## Open source
 
