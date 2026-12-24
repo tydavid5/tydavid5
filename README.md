@@ -6,9 +6,9 @@
 
 ### About me
 
-- MSc Immunology, University of Ibadan (In view). BSc Microbiology 📚
+- MSc Immunology, University of Ibadan (In view). BSc Microbiology
 - I build in JavaScript, TypeScript and Python: web apps, AI agents, wallets and health tools.
-- Chess and open source contributions in my free time ♟️🔧
+- Chess and open source contributions in my free time
 
 ## Tech stack
 
@@ -28,8 +28,6 @@
 | Anfààní | Applications are wasted on jobs marked remote that might actually be georestricted (Nigeria-First Prototype). | JavaScript, Node.js, Vercel | https://anfaani-amber.vercel.app |
 | Immune Response Simulator | Helps Students & Professionals picture Immunity from one body extending up to a whole population. | Interactive simulation | https://github.com/tydavid5/immune-response-simulator |
 | FieldCare | Offer Rural health workers triage assistance when they are offline, and a fuller care plan when they are back online. | JavaScript, Firebase, Gemini | https://fieldcare.vercel.app |
-| Bloop | The internet's common room to read, play, listen and hang out together. | JavaScript, HTML, PWA | https://bloop-common-room.netlify.app |
-| Devil's Advocate | Everyone falls in love with their own idea, and no one around them says the hard truth about it. | JavaScript, SERV AI | https://devils-advocate-hazel.vercel.app |
 
 ## Open source
 
