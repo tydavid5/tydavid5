@@ -6,8 +6,8 @@
 
 ### About me
 
+- I build in JavaScript, TypeScript and Python: web apps, AI agents, wallets and health tools
 - MSc Immunology, University of Ibadan (In view). BSc Microbiology
-- I build in JavaScript, TypeScript and Python: web apps, AI agents, wallets and health tools.
 - Chess and open source contributions in my free time
 
 ## Tech stack
@@ -27,7 +27,7 @@
 | --- | --- | --- | --- |
 | Anfààní | Applications are wasted on jobs marked remote that might actually be georestricted (Nigeria-First Prototype). | JavaScript, Node.js, Vercel | https://anfaani-amber.vercel.app |
 | Immune Response Simulator | Helps Students & Professionals picture Immunity from one body extending up to a whole population. | Interactive simulation | https://github.com/tydavid5/immune-response-simulator |
-| FalconPerp | Solana perp traders hold margin in Ed25519 accounts, so one quantum break of that curve could drain every open position at once. | Anchor, Solana, Falcon-512 | https://falcon-perp.vercel.app |
+| FalconPerp | Solana perp traders hold margin in Ed25519 accounts, one quantum break of that curve could drain every open position at once. | Anchor, Solana, Falcon-512 | https://falcon-perp.vercel.app |
 
 ## Open source
 
