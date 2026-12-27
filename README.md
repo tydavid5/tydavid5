@@ -37,6 +37,7 @@
 - Hermes Agent, PR 150638: add Recall Vault to the plugin catalog. Merged.
 - MetaMask, PR 40207: remove the legacy swapsTransactions key from Engine.resetState so TransactionController stops throwing on every update. Fixes issue 40065. Merged.
 - Veil, PR 285: add SEP-10 challenge verification tests and validation. Merged.
+- Radix Primitives, PR 4404: menu content now takes focus when reopened during its exit animation, across DropdownMenu, ContextMenu and Menubar. Fixes issue 4371. Merged.
 
 ## Find me Elsewhere
 
