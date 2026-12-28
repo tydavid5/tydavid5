@@ -31,9 +31,7 @@
 
 ## Open source
 
-- Viem, PR 5578: an empty HTTP 200 reply now errors with HttpRequestError instead of resolving undefined. Fixes issue 5570.
-- Wagmi, PR 5307: let a deployment alias an artifact ABI under a new name.
-- QoreChain SDK, PR 3: make broadcast results JSON serializable, gas as a number, not bigint.
+- Viem, PR 5578: an empty HTTP 200 reply now errors with HttpRequestError instead of resolving undefined. Fixes issue 5570. Merged.
 - Hermes Agent, PR 150638: add Recall Vault to the plugin catalog. Merged.
 - MetaMask, PR 40207: remove the legacy swapsTransactions key from Engine.resetState so TransactionController stops throwing on every update. Fixes issue 40065. Merged.
 - Veil, PR 285: add SEP-10 challenge verification tests and validation. Merged.
