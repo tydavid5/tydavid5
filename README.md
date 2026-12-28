@@ -17,7 +17,7 @@
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-stats-card-weld.vercel.app/api?username=tydavid5" alt="5's GitHub stats" width="55%" />
+  <img src="https://github-stats-card-weld.vercel.app/api?username=tydavid5&v=2" alt="5's GitHub stats" width="55%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tydavid5&layout=compact&theme=default" alt="Most used languages" width="40%" />
 </p>
 
